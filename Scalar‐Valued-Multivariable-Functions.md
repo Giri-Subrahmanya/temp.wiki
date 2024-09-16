@@ -23,8 +23,6 @@ $(5,5)$ is in the domain. $5+5=10$ is in the codomain. The graph contains the po
 
 <img src="https://github.com/user-attachments/assets/c33de1b9-55c0-4eaf-b70f-ab0b57aba740" width="600" alt="image">
 
-$(5,5)$ is in the domain. $5+5=10$ is in the codomain. The graph contains the point $(5,5,10)$
-
 ## $f(x,y)=\sin(xy)$
 
 This graph is oscillating. Notice the function along the $x$ - $axis$ and the $y$ - $axis$. The value of $xy$ is $0$ along these two axes, as a result, $\sin(xy)$ is also $0$. Therefore, the graph is touching the $XY$ - $Plane$ along these two axes.
