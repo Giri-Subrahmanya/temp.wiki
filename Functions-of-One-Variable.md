@@ -31,3 +31,7 @@ A function $\displaystyle f:D\rightarrow ℝ$ is a function of one variable iff 
 ### GRAPHICALLY
 * $x$-axis : Domain
 * $y$-axis : Codomain
+
+||||
+|---|---|---|
+|h|i|g|
