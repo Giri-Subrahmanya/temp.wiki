@@ -18,8 +18,8 @@ We could also have an arithmetic combination or composition of the above functio
 $$f(x)=\sin(x^2-1)+\ln\Biggl(\frac{9x}{\sqrt{x^3+5-1}}\Biggr)$$
 
 ### PLOTTING GRAPHS
-* $x$-axis : Domain
-* $y$-axis : Codomain
+* $x$ - $axis$ : Domain
+* $y$ - $axis$ : Codomain
 
 
 ### GRAPH $f(x)=\frac{3x^2+5}{9-x}$
