@@ -22,13 +22,13 @@ $$f(x)=\sin(x^2-1)+\ln\Biggl(\frac{9x}{\sqrt{x^3+5-1}}\Biggr)$$
 * $y$ - $axis$ : Codomain
 
 
-### GRAPH $f(x)=\frac{3x^2+5}{9-x}$
+### $f(x)=\frac{3x^2+5}{9-x}$
 
 <img src="https://github.com/user-attachments/assets/c8e24975-6dd0-4c0c-866a-4035398f9013" width="300" alt="image">
 
 
 
-### GRAPH $f(x)=e^x$ and $f(x)=\ln(x)$
+### $f(x)=e^x$ and $f(x)=\ln(x)$
 
 <img src="https://github.com/user-attachments/assets/53d59ace-a101-4d7b-ba81-81bea308a370" width="300" alt="image">
 
