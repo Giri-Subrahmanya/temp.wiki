@@ -1,6 +1,6 @@
 <H1>FUNCTIONS OF ONE VARIABLE</h1>
 
->A function $\displaystyle f:D\rightarrow ℝ$ is a function of one variable iff $D\subseteq ℝ$.
+A function $\displaystyle f:D\rightarrow ℝ$ is a function of one variable iff $D\subseteq ℝ$.
 
 <h3>EXAMPLES</h3>
 
