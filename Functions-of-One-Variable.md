@@ -21,6 +21,7 @@ $$f(x)=\sin(x^2-1)+\ln\Biggl(\frac{9x}{\sqrt{x^3+5-1}}\Biggr)$$
 * $x$ - $axis$ : Domain
 * $y$ - $axis$ : Codomain
 
+Let us look at the graphs of a few functions.
 
 ### $f(x)=\frac{3x^2+5}{9-x}$
 
