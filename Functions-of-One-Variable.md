@@ -11,7 +11,7 @@ A function $\displaystyle f:D\rightarrow ℝ$ is a function of one variable iff 
 |Trigonometric Functions|$\displaystyle f( x) =\sin( x) ,\ f( x) =\cos( x) ,\ f( x) =\tan( x)$|
 |Exponential Functions|$\displaystyle f( x) =e^{x},\ f(x)=3^x$|
 |Logarithm Functions|$\displaystyle f( x) =\log_{10}(x),\ f(x)=log_4(x)$|
-
+<br>
 
 We could also have an arithmetic combination or composition of the above functions
 
