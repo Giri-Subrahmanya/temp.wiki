@@ -12,6 +12,7 @@ A function $\displaystyle f:D\rightarrow ℝ$ is a function of one variable iff 
 |Exponential Functions|$\displaystyle f( x) =e^{x},\ f(x)=3^x$|
 |Logarithm Functions|$\displaystyle f( x) =\log_{10}(x),\ f(x)=log_4(x)$|
 
+
 We could also have an arithmetic combination or composition of the above functions
 
 $$f(x)=\sin(x^2-1)+\ln\Biggl(\frac{9x}{\sqrt{x^3+5-1}}\Biggr)$$
