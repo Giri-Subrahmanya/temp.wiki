@@ -20,7 +20,7 @@ Let us look at the graphs of a few functions.
 
 ## $f(x,y)=x+y$
 
-$(5,5)$ is in the domain. $5+5=10$ is in the codomain. The graph contains the point $(5,5,10)$. It is also a plane in $ℝ^3$
+$(5,5)$ is in the domain. $5+5=10$ is in the codomain. The graph contains the point $(5,5,10)$. This graph is also a plane in $ℝ^3$
 
 <img src="https://github.com/user-attachments/assets/c33de1b9-55c0-4eaf-b70f-ab0b57aba740" width="600" alt="image">
 
