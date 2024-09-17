@@ -2,7 +2,7 @@
 
 Let $D \subseteq ℝ^n$, where $n>1$ and let $f:D \rightarrow ℝ^m$ be a multivariable function, where $m⩾1$.
 
-Let $Range(f) \subseteq E \subseteq ℝ^m$ and let $g:E \rightarrow ℝ^p$, where $p⩾$.
+Let $Range(f) \subseteq E \subseteq ℝ^m$ and let $g:E \rightarrow ℝ^p$, where $p⩾1$.
 
 For each $x\in D$ we will have $f(x)\in ℝ^n$.
 Since, $Range(f) \subseteq E$, we can say that $f(x)\in E$.
