@@ -10,4 +10,4 @@ Therefore, $g(f(x))$ is well defined and $g(f(x))\in ℝ^p$
 
 $g \circ f:D \rightarrow ℝ^p$ is a multivariable function. It is called as the composition of $f$ and $g$. It is defined as follows:
 
-$$g\circ f (x)=g(f(x))$$ 
+$$g\circ f (x)=g(f(x))$$
