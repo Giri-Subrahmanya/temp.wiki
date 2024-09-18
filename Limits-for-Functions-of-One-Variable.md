@@ -1,0 +1,68 @@
+To understand the concept of limits for multivariable functions, let us have a look at the limits of functions of one variable.
+
+## OPEN INTERVAL
+An open interval about "c" is given by $(d-\delta,c+\delta)$, where $\delta$ is some real number.
+
+An open interval about $5$, where $\delta = 2$ is $(3,7)$.
+
+<img src="https://github.com/user-attachments/assets/c69a067a-5024-429f-814e-d9b1b80702e5" width="650" alt="image" >
+
+
+## **INFORMAL DESCTRIPTION**
+A function $f(x)$ is defined on an open interval about $c$, except possibly at $c$. If the value of $f(x)$ is sufficiently close to $L$ for all $x$ sufficiently close to $c$, then we say that $f$ approaches **limit** $L$ as $x$ approaches $c$. It is given as follows:
+
+$$\lim_{x \rightarrow c} f( x) =L$$
+
+There are two ways to approach $c$,
+* from its left
+* from its right
+
+<img src="https://github.com/user-attachments/assets/09931ac2-677d-47bf-93d9-21b48a55fcdc" width="350" alt="image" >
+<br><br>
+
+Let us look at two functions and observe the value of $f(x)$ as $x$ becomes sufficiently close to $3$.
+
+## $f(x)=(x-3)^2+1$
+
+Let us look at the value of $f(x)$ when $x$ is sufficiently close to $c$, where $c=3$.
+
+### From the Left
+
+
+|x | 2.91 | 2.92 | 2.93 | 2.94 | 2.95 | 2.96 | 2.97 | 2.98 | 2.99|
+|-|-|-|-|-|-|-|-|-|-|
+|**f(x)** | **1.0081** | **1.0064** | **1.0049** | **1.0036** | **1.0025** | **1.0016** | **1.0009** | **1.0004** | **1.0001**|
+
+
+### From the Right
+|x|3.09 | 3.08 | 3.07 | 3.06 | 3.05 | 3.04 | 3.03 | 3.02 | 3.01|
+|-|-|-|-|-|-|-|-|-|-|
+|**f(x)** | **1.0081** | **1.0064** | **1.0049** | **1.0036** | **1.0025** | **1.0016** | **1.0009** | **1.0004** | **1.0001**|
+
+
+From both the sides, we can see that the value of $f(x)$ is sufficiently close to $1$ as $x$ becomes sufficiently to $3$.
+
+
+## $g(x)=\frac{|x-3|}{x-3}$
+
+### From the Left
+
+
+|x | 2.91 | 2.92 | 2.93 | 2.94 | 2.95 | 2.96 | 2.97 | 2.98 | 2.99|
+|-|-|-|-|-|-|-|-|-|-|
+|**g(x)** | **-1**| **-1**| **-1**| **-1**| **-1**| **-1**| **-1**| **-1**| **-1**|
+
+### From the Right
+|x|3.09 | 3.08 | 3.07 | 3.06 | 3.05 | 3.04 | 3.03 | 3.02 | 3.01|
+|-|-|-|-|-|-|-|-|-|-|
+|**g(x)** | **1** | **1**| **1**| **1**| **1**| **1**| **1**| **1**| **1**| **1**|
+
+From the left, we can see that $g(x)$ is $-1$ when $x$ is sufficiently close to $3$.
+
+From the right, we can see that $g(x)$ is $1$ when $x$ is sufficiently close to $3$.
+
+## OBSERVATIONS
+
+The function $f(x)=(x-3)^2+1$ satisfied the informal description of limit. The value of $f(x)$ was sufficiently close to $1$ for all $x$ sufficiently close to $3$. Therefore,
+
+$$\lim_{x\rightarrow 3} f(x) = \lim_{x\rightarrow 3} (x-3)^2+1=1$$
