@@ -89,23 +89,7 @@ On taking a closer look at $g(x)=\frac{|x-3|}{x-3}$, we can see that the followi
 * From the left, $g(x)$ is $-1$ for all $x$ sufficiently close to $3$.
 * From the right, $g(x)$ is $1$ for all $x$ sufficiently close to $3$.
 
-These two observations will help us in defining "Left Limit" and "Right Limit". Before looking at these, let us understand how close is "sufficiently close".
+These two observations will help us to informally describe "Left Limit" and "Right Limit".
 
-## SUFFICIENTLY CLOSE
+## LEFT LIMIT
 
-A function $f(x)$ is sufficiently close to $L$ for all $x$ sufficiently close to $c$ if, _**for every**_ number $\epsilon >0$, there exist a corresponding number $\delta >0$ such that $|f(x)-L|<\epsilon$ whenever $0<|x-c|<\delta$.
-
-To understand this, let us look at $f(x)=(x-3)^2+1$. We saw that $f(x)$ was getting closer to $1$ when $x$ was becoming closer to $3$.
-
-Taking $L=1$, let us see if there exist a $\delta >0$ corresponding to different $\epsilon >0$ such that $|f(x)-1|<\epsilon$ whenever $0<|x-3|<\delta$.
-
-### If $\epsilon =0.5$
-
-
-$$\begin{matrix} 
-|f(x) - 1| < 0.5 \\
-|((x - 3)^2+1) - 1| < 0.5 \\
-|(x-3)^2|<0.5 \\
-\end{matrix}$$
-
-Since $(x-3)^2$ is always greater than or equal to zero
