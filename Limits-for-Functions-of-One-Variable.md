@@ -9,7 +9,7 @@ An open interval about $5$ for $\delta = 2$ is $(3,7)$.
 
 
 ## **INFORMAL DESCTRIPTION**
-A function $f(x)$ is defined on an open interval about $c$, except possibly at $c$. If the value of $f(x)$ is sufficiently close to $L$ for all $x$ sufficiently close to $c$, then we say that $f$ approaches **limit** $L$ as $x$ approaches $c$. It is given as follows:
+A function $f(x)$ is defined on an open interval about $c$, except possibly at $c$. If the value of $f(x)$ is sufficiently close to $L$ for all $x$ _**sufficiently**_ close to $c$, then we say that $f$ approaches **limit** $L$ as $x$ approaches $c$. It is given as follows:
 
 $$\lim_{x \rightarrow c} f( x) =L$$
 
@@ -93,3 +93,22 @@ These two observations will help us to informally describe "Left Limit" and "Rig
 
 ## LEFT LIMIT
 
+A function $f(x)$ is defined on an open interval about $c$, except possibly at $c$. If the value of $f(x)$ is sufficiently close to $L$ for all $x<c$ _**sufficiently**_ close to $c$, then we say that the left limit of $f$ exists at $c$ and is equal to $L$. It is given as:
+
+$$\lim_{x\rightarrow c^-}f(x)=L$$
+
+## RIGHT LIMIT
+
+A function $f(x)$ is defined on an open interval about $c$, except possibly at $c$. If the value of $f(x)$ is sufficiently close to $L$ for all $x>c$ _**sufficiently**_ close to $c$, then we say that the right limit of $f$ exists at $c$ and is equal to $L$. It is given as:
+
+$$\lim_{x\rightarrow c^+}f(x)=L$$
+
+## LIMIT
+
+A function $f(x)$ is defined on an open interval about $c$, except possibly at $c$. We say that the limit of $f(x)$ at $c$ exists and is equal to $L$ if $:$
+* Left hand limit of $f$ exists at $c$ and is equal to $L$
+* Right hand limit of $f$ exists at $c$ and is equal to $L$
+
+## ADDITIONAL MENTION
+
+As mentioned in the introductory page, these notes are aimed at providing an intuition about the concepts. To formally understand what "**_sufficiently close_** " means, kindly have a look at the _**EPSILON-DELTA**_ definition of limit.
