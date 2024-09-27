@@ -109,6 +109,6 @@ A function $f(x)$ is defined on an open interval about $c$, except possibly at $
 * Left hand limit of $f$ exists at $c$ and is equal to $L$
 * Right hand limit of $f$ exists at $c$ and is equal to $L$
 
-## ADDITIONAL MENTION
+## CONCLUSION
 
 As mentioned in the introductory page, these notes are aimed at providing an intuition about the concepts. To formally understand what "**_sufficiently close_** " means, kindly have a look at the _**EPSILON-DELTA**_ definition of limit.
