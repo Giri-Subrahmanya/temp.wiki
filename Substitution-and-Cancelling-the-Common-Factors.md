@@ -67,7 +67,7 @@ A few algebraic identities might be needed. Some are given below:
 * $a^{3} +b^{3} +c^{3} -3abc=( a+b+c)\left( a^{2} +b^{2} +c^{2} -ab-bc-ac\right)$
 * $(a+b+c)^{2} =a^{2} +b^{2} +c^{2} +2ab+2ac+2bc$
 
-### EXAMPLE
+### EXAMPLE-3
 $\mathbb{Find} \displaystyle \lim _{( x,y)\rightarrow ( 3,1)}\left(\frac{x^{2} -3xy^{2}}{x^{2} -9y^{4}}\right)$
 
 If we substitute $(3,1)$ into the denominator, we will get $0$. Let us cancel the common factors.
