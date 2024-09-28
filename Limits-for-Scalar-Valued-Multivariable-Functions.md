@@ -128,3 +128,11 @@ The first column is the value $x$ close to $1$, but greater than $1$. Using $x$,
 * From **PATH-1**, along $y=x^2-2x+2$, for example, $g(0.998,1.000004)=-62437687.19$ and $g(0.999,1.000001)=-499750374.7$. This clearly shows the drastic change. A similar observation can be made for the function's value along other curves.
 * Along $y=x^2-2x+2$, as $(x,y)$ approaches $(1,1)$ from **PATH-1**, the function's value is approaching $\infty$, whereas, as $(x,y)$ approaches $(1,1)$ along **PATH-2**, the function's value is approaching $-\infty$.
 * These observations are enough to say that the limit of $g(x,y)$ as $(x,y)\rightarrow (1,1)$ does not exist. Later, we shall see a formal way to arrive at this conclusion.
+
+## RULES ABOUT LIMITS OF SCALAR VALUED MULTIVARIABLE FUNCTIONS
+
+As mentioned in the introductory section, the aim of these notes is to provide intuition about Multivariable Calculus. Refer to the lecture slides for the definition of limit. The above explanations were hopefully clear enough to understand the concept of limit.
+
+However, we shall look at the some rules which has to be followed for finding the limit of a function.
+
+1. 
