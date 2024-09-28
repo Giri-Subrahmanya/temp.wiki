@@ -60,7 +60,7 @@ The first column is the value $x$ close to $1$, but less than $1$. Using $x$, th
 
 ### PATH-2
 
-The first column is the value $x$ close to $1$, but greater than $1$. Using $x$, the value of $y$ has been computed for different curves. Using these two, the function's value has been computed. Please note that $f(x,y)$ is computed using $x$ from the first column and using $y$ from the second  
+The first column is the value $x$ close to $1$, but greater than $1$. Using $x$, the value of $y$ has been computed for different curves. Using these two, the function's value has been computed.
 
 |$x$||$y=x$|$f(x,y)$||$y=2-x$|$f(x,y)$||$y=x^2-2x+2$|$f(x,y)$||$y=e^{x-1}$|$f(x,y)$||$y=\ln(x)+1$|$f(x,y)$|
 |--    | - | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --|
@@ -81,7 +81,9 @@ Notice that $g(1,1)$ is not defined
 
 ### PATH-1
 
-|$x$||$y=x$|$g(x,y)$||$g=2-x$|$g(x,y)$||$g=x^2-2x+2$|$g(x,y)$||$g=e^{x-1}$|$g(x,y)$||$g=\ln(x)+1$|$g(x,y)$|
+The first column is the value $x$ close to $1$, but less than $1$. Using $x$, the value of $y$ has been computed for different curves. Using these two, the function's value has been computed.
+
+|$x$||$y=x$|$g(x,y)$||$y=2-x$|$g(x,y)$||$y=x^2-2x+2$|$g(x,y)$||$y=e^{x-1}$|$g(x,y)$||$y=\ln(x)+1$|$g(x,y)$|
 |-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --|
 | 0.991| | 0.991| 6089.631738 | | 1.009| -6200.240589 | | 1.000081| -682825.9892| | 0.9910403788| 6117.325429| | 0.9909592553| 6061.937859|
 | 0.992| | 0.992| 7718.875502 | | 1.008| -7843.373494 | | 1.000064 | -972702.8112 |   | 0.9920319148 | 7750.041499 |   | 0.9919678283 | 7687.709338|
@@ -95,7 +97,9 @@ Notice that $g(1,1)$ is not defined
 
 ### PATH-2
 
-|$x$||$y=x$|$g(x,y)$||$g=2-x$|$g(x,y)$||$g=x^2-2x+2$|$g(x,y)$||$g=e^{x-1}$|$g(x,y)$||$g=\ln(x)+1$|$g(x,y)$|
+The first column is the value $x$ close to $1$, but greater than $1$. Using $x$, the value of $y$ has been computed for different curves. Using these two, the function's value has been computed.
+
+|$x$||$y=x$|$g(x,y)$||$y=2-x$|$g(x,y)$||$y=x^2-2x+2$|$g(x,y)$||$y=e^{x-1}$|$g(x,y)$||$y=\ln(x)+1$|$g(x,y)$|
 |-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --|
 |1.009 |   | 1.009 | 6256.29728  |   | 0.991 | -6144.688408 |   | 1.000081 | 688999.4538 |   | 1.009040622 | 6228.436915 |   | 1.008959741 | 6284.157831|
 |1.008 |   | 1.008 | 7906.374502 |   | 0.992 | -7780.876494 |   | 1.000064 | 980515.9363 |   | 1.008032086 | 7875.041833 |   | 1.00796817  | 7937.707338|
@@ -109,3 +113,18 @@ Notice that $g(1,1)$ is not defined
 
 ## OBSERVATIONS
 
+## $f(x,y)==x^2+y^2$
+
+* From **PATH-1**, along all the five curves, the function's value is approaching $2$ as $(x,y)$ approaches $(1,1)$.
+* From **PATH-2**, along all the five curves, the function's value is approaching $2$ as $(x,y)$ approaches $(1,1)$.
+* These observations seems to suggest that the limit of $f(x,y)$ as $(x,y)\rightarrow (1,1)$ exists and is equal to $2$.
+* However, these observations are not enough to say that the limit of $f(x,y)$ as $(x,y)\rightarrow (1,1)$ exists.
+* We would have to check the same for every curve passing through $(1,1)$ to arrive at a conclusion. We could come up with as many curves as we want. Therefore, this is not a good approach. However, this provides an idea of the concept of limits for multivariable functions.
+
+## $g(x,y)=\frac{xy}{(x^2-1)(y-1)}$
+
+* From both the paths, along all the five curves, the function's value is not approaching any particular value.
+* A small change in $(x,y)$ is changing the value of the function drastically.
+* From **PATH-1**, along $y=x^2-2x+2$, for example, $g(0.998,1.000004)=-62437687.19$ and $g(0.999,1.000001)=-499750374.7$. This clearly shows the drastic change. A similar observation can be made for the function's value along other curves.
+* Along $y=x^2-2x+2$, as $(x,y)$ approaches $(1,1)$ from **PATH-1**, the function's value is approaching $\infty$, whereas, as $(x,y)$ approaches $(1,1)$ along **PATH-2**, the function's value is approaching $-\infty$.
+* These observations are enough to say that the limit of $g(x,y)$ as $(x,y)\rightarrow (1,1)$ does not exist. Later, we shall see a formal way to arrive at this conclusion.
