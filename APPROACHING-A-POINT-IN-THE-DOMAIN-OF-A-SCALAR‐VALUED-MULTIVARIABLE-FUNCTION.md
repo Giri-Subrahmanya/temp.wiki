@@ -40,7 +40,7 @@ Along every curve, we can approach $(1,1)$ either by **PATH-1** or by **PATH-2**
 * **PATH-1** - $x<1$
 * **PATH-2** - $x>1$
 
-## $f(x,y)==x^2+y^2$
+## $f(x,y)=x^2+y^2$
 
 ### PATH-1
 
@@ -113,7 +113,7 @@ The first column is the value $x$ close to $1$, but greater than $1$. Using $x$,
 
 ## OBSERVATIONS
 
-### $f(x,y)==x^2+y^2$
+### $f(x,y)=x^2+y^2$
 
 * From **PATH-1**, along all the five curves, the function's value is approaching $2$ as $(x,y)$ approaches $(1,1)$.
 * From **PATH-2**, along all the five curves, the function's value is approaching $2$ as $(x,y)$ approaches $(1,1)$.
