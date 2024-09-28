@@ -113,7 +113,7 @@ The first column is the value $x$ close to $1$, but greater than $1$. Using $x$,
 
 ## OBSERVATIONS
 
-## $f(x,y)==x^2+y^2$
+### $f(x,y)==x^2+y^2$
 
 * From **PATH-1**, along all the five curves, the function's value is approaching $2$ as $(x,y)$ approaches $(1,1)$.
 * From **PATH-2**, along all the five curves, the function's value is approaching $2$ as $(x,y)$ approaches $(1,1)$.
@@ -121,7 +121,7 @@ The first column is the value $x$ close to $1$, but greater than $1$. Using $x$,
 * However, these observations are not enough to say that the limit of $f(x,y)$ as $(x,y)\rightarrow (1,1)$ exists.
 * We would have to check the same for every curve passing through $(1,1)$ to arrive at a conclusion. We could come up with as many curves as we want. Therefore, this is not a good approach. However, this provides an idea of the concept of limits for multivariable functions.
 
-## $g(x,y)=\frac{xy}{(x^2-1)(y-1)}$
+### $g(x,y)=\frac{xy}{(x^2-1)(y-1)}$
 
 * From both the paths, along all the five curves, the function's value is not approaching any particular value.
 * A small change in $(x,y)$ is changing the value of the function drastically.
