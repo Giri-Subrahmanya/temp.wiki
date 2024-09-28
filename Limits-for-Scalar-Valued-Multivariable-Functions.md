@@ -36,6 +36,7 @@ Along every curve, we can approach $(1,1)$ either by **PATH-1** or by **PATH-2**
 |Along $y=x$|Along $y=2-x$|Along $y=x^2-2x+2$|Along $e^{x-1}$|Along $\ln^{x}+1$|
 |-|-|-|-|-|
 |<img src="https://github.com/user-attachments/assets/77aec19f-aeea-41ae-aed1-08bec8c1e215" width="200" alt="image">|<img src="https://github.com/user-attachments/assets/cf542c97-de8b-4ce7-b755-6f49f098255f" width="200" alt="image">|<img src="https://github.com/user-attachments/assets/ea15902a-e9f8-4f9f-bba6-a5aff2ebc9df" width="200" alt="image">|<img alt="image" src="https://github.com/user-attachments/assets/356887e0-c10e-41b1-b6ac-7c51ea398fdd" width="200" alt="image">|<img src="https://github.com/user-attachments/assets/20bff2af-b708-42e8-9f81-c1747bf03178" width="200" alt="image">|
+
 <br><br>
 * **PATH-1** - $x<1$
 * **PATH-2** - $x>1$
