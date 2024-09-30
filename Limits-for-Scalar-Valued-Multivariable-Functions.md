@@ -136,4 +136,13 @@ As mentioned in the introductory section, the aim of these notes is to provide i
 
 However, we shall look at the some rules which has to be followed for finding the limit of a function.
 
-1. 
+1. If $\lim\limits_{x \rightarrow a} f(x)=F$, $\lim\limits_{x\rightarrow a} g(x)=G$ and $c\in ℝ$, then $\lim\limits_{x\rightarrow a} (xf+g)(x)=xF+G$.
+
+2. If $\lim\limits_{x \rightarrow a} f(x)=F$, $\lim\limits_{x\rightarrow a} g(x)=G$, then $\lim\limits_{x\rightarrow a} (fg)(x)=FG$.
+
+3. If $\lim\limits_{x \rightarrow a} f(x)=F$, $\lim\limits_{x\rightarrow a} g(x)=G\ne 0$, then the function $\frac{f}{g}$ is defined in  at least a small interval around $a$ and 
+$\lim\limits_{x\rightarrow a} \frac{f}{g}(x)=\frac{F}{G}$.
+
+4. **Composition** $:$ Suppose $f$ is a scalar-valued multivariable function and g is a function of one variable such that the composition $g\circ f$ is well-defined. If $\lim\limits_{x\rightarrow a} f(x)=F$, $\lim\limits_{x->F} g(x)=L$, then $(g\circ f)(x)=L$.
+
+5. **The Sandwich Principle** $:$ If $\lim\limits_{x\rightarrow a} f(x)=L$, $\lim\limits_{x\rightarrow a}g(x)=L$, and $h(x)$ is a function such that $f(x)≤h(x)≤g(x)$, then $\lim\limits_{x\rightarrow a}h(x)=L$
