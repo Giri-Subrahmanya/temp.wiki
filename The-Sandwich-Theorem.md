@@ -37,7 +37,9 @@ $$\lim\limits _ {(x,y)\rightarrow (x_{0},y_{0})} f(x,y) =L$$
 
 * $0⩽x^2⩽x^2+y^2$
 
-* $-x⩽x\sin(\frac{1}{x})⩽x$
+* $-1⩽x\sin(1/x)⩽1$
+
+* $-x⩽x\sin(1/x)⩽x$
 
 * $0⩽2|xy|⩽x^2+y^2$
 
