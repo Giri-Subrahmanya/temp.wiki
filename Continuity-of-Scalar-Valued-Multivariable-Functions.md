@@ -8,7 +8,7 @@ $f:D\rightarrow ℝ$ is a scalar valued multivariable function, where $D \in ℝ
 
 * $\lim\limits _ {x \rightarrow v} f(x)=f(v)$
 
-In simple words, the limit of $f$ must exists at $v$, the function should be defined at $v$ and the value of the function at $v$ should be the limit of the function at $v$ should be equal to the value of the function at $v$
+In simple words, the limit of $f$ must exists at $v$, the function should be defined at $v$ and the value of the function at $v$ should be equal to the limit of the function at $v$.
 
 If a function is continuous at a point, then the limit at that point can be found by evaluating the function at that point.
 
