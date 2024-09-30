@@ -36,7 +36,8 @@ $$f( x,y)\Bigl|_{y=mx} =\frac{3x( mx)}{x^{2} +( mx)^{2}} =\frac{3mx^{2}}{x^{2} +
 Now, let us find $\lim\limits_{( x,y)\rightarrow ( 0,0)} f( x,y)\Bigl|_{y=mx}$
 
 $$ \begin{matrix} 
-\lim\limits_{(x,y)\rightarrow (0,0)} f(x,y) |_{y=mx} & =& \lim\limits_{(x,y)\rightarrow (0,0)} \frac{3m}{1+m^2} \\
-& & \\
-& = & \frac{3m}{1+m^2}
+\lim\limits_{(x,y)\rightarrow (0,0)}  f(x,y) |_{y=mx} & = & \frac{3m}{1+m^2} \\
+ & & \\
+ & = & \frac{3m}{1+m^2}
 \end{matrix} $$
+
