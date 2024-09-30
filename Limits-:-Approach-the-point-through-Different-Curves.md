@@ -75,6 +75,8 @@ Approaching $(0,0)$ along different curves gives us different limits. Therefore,
 
 ## EXAMPLE-2
 
+<h6>(Taken from Exercise 14.2, Thomas' Calculus, $14^{th}$ edition) </h6>
+
 ### $f(x,y)=\frac{x\ln(y)}{x^2+(\ln(y))^2}$ . $\mathrm{Find\ } \lim\limits _{(x,y)\rightarrow (0,1) } f(x,y) \mathrm{\ if\ it\ exists.}$
 
 Again, substituting $\displaystyle ( 0,1)$ into the denominator will give us $\displaystyle 0$. We do not have any common factors between the numerator and the denominator to cancel.
