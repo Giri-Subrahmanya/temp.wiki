@@ -1,6 +1,6 @@
 # CONTINUITY OF SCALAR VALUED MULTIVARIABLE FUNCTIONS
 
-$f:D\rightarrow ℝ$ is a scalar valued multivariable function, where $D \in ℝ^d$. $f(x)$ is continuous at $v \in D$ if the following conditions are true: 
+$f:D\rightarrow ℝ$ is a scalar valued multivariable function, where $D \in ℝ^d$. $f(x)$ is continuous at $v \in D$ if the following conditions are true
 
 * Limit of $f$ at $v$ must exist
 
